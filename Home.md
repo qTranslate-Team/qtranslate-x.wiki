@@ -1,5 +1,11 @@
-WordPress plugin qTranslate-X is a descendant of [qTranslate](https://wordpress.org/plugins/qtranslate/), originally developed by [Qian Qin] (http://www.qianqin.de/qtranslate/).
-
-While the back-end database framework is left almost intact, the design of editors is drastically changed and improved to be much less vulnerable to WP updates. Instead of seeing multiple lines per each language for title, qTranslate-X provides language switching buttons, which, once pressed, make all the text fields to be filled with the language chosen. The instant language change happens locally in your browser without sending an additional request to the server.
-
-A general description, FAQ, and support forum are available at WordPress site https://wordpress.org/plugins/qtranslate-x/
+# qTranslate X #
+Developed by: qTranslate Team based on original code by Qian Qin
+Contributors: johnclause, chineseleper, Vavooon
+Tags: multilingual, language, admin, tinymce, bilingual, widget, switcher, i18n, l10n, multilanguage, translation
+Requires at least: 3.9
+Tested up to: 4.1.1
+Stable tag: 3.2.2
+License: GPLv3 or later
+Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QEXEK3HX8AR6U
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
+Adds user-friendly multilingual content management and translation support. It is an up-to-date fork of qTranslate with many additional features.
