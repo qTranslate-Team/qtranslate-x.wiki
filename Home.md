@@ -1,3 +1,4 @@
+## qTranslate-X ##
 Developed by: qTranslate Team based on original code by Qian Qin
 
 Contributors: johnclause, chineseleper, Vavooon
