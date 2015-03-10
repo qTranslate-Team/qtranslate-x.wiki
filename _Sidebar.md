@@ -1,5 +1,5 @@
-[Home](https://github.com/qTranslate-Team/qtranslate-x/wiki)
-[Description](https://github.com/qTranslate-Team/qtranslate-x/wiki/Description)
-https://github.com/qTranslate-Team/qtranslate-x/wiki/Installation
-https://github.com/qTranslate-Team/qtranslate-x/wiki/Frequently-Asked-Questions
-https://github.com/qTranslate-Team/qtranslate-x/wiki/Credentials
+* [Home](https://github.com/qTranslate-Team/qtranslate-x/wiki)
+* [Description](https://github.com/qTranslate-Team/qtranslate-x/wiki/Description)
+* [Installation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Installation)
+* [Frequently-Asked-Questions](https://github.com/qTranslate-Team/qtranslate-x/wiki/Frequently-Asked-Questions)
+* [Credentials](https://github.com/qTranslate-Team/qtranslate-x/wiki/Credentials)
