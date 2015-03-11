@@ -8,3 +8,4 @@
 ###[Guide to Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Translation)###
 * [Start New Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Translation#start-new-translation)
 * [Update Existing Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Translation#update-existing-translation)
+* [Tips for Good Translations](https://github.com/qTranslate-Team/qtranslate-x/wiki/Tips-for-Good-Translations)
