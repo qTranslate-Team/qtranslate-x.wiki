@@ -48,8 +48,8 @@ WordPress.com theme names (e.g. Twenty Fourteen) are not to be translated.
 
 WordPress makes date display translatable using [PHP date formats](http://www.php.net/manual/function.date.php). You may come across date references when translating user interface strings. See below for examples of converted dates:
 
-Y/m/d g:i:s A is converted to 2014/01/15 6:20:40 PM
-j F, Y @ G:i:s is converted to 15 January, 2014 @ 18:20:40
+`Y/m/d g:i:s A` is converted to `2014/01/15 6:20:40 PM`  
+`j F, Y @ G:i:s` is converted to `15 January, 2014 @ 18:20:40`  
 
 When translating for your locale, move the parameters  and add text as needed to confirm with the date format for your target language. Occasionally, replacing parameters (e.g. to 24-hour format with 12-hour format) will be appropriate for the locale.
 
@@ -63,13 +63,11 @@ Translated .po files need to be in Unicode/UTF-8 format without BOM (need to be 
 
 HTML code/entities and variables (placeholders such as %1$s, %s, %d, etc.) can be moved around within a string but should not be translated or modified. Rare exceptions are noted in locale-specific translation guides as applicable.
 
-
-
-
-
 From:
 * https://make.wordpress.org/polyglots/handbook/translating/expectations/
 * https://en.support.wordpress.com/translation-style-guide/
+
+***
 
 ## Translation Resources ##
 https://en.support.wordpress.com/translation-resources/
