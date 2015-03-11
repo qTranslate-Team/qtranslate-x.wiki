@@ -24,5 +24,52 @@ If you get stuck or need direction, try reading through the translations of othe
 
 Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use [glossary and style guide](https://make.wordpress.org/polyglots/handbook/translating/glossary-style-guide/) specific to your language.
 
+***
+
+#### Easy to understand. ###
+
+WordPress.com translations should be easy to read and understand, even for non-technical users. Strive for friendliness, clarity, brevity, and active voice.
+
+#### Make it your own. ####
+
+The tone should reflect that of the original English writing. Focus on conveying the meaning and sentiment of the English, rather than providing a word-for-word translation. Some jokes and references might not work for all countries — in this case, you might want to omit or replace them with what will make sense for your locale. For example, we frequently use informal language like “Howdy,” a southern American English colloquial greeting. We use “Thanks for Flying with Us” in a few places, a casual and welcoming reference to how airlines often thank their passengers. The default WordPress install includes lyrics from “Hello Dolly,” a classic of American musical theater.
+
+#### Keep it modern. ####
+Ensure that you are up to date with the latest online and linguistic developments. Use modern terms and phrases and avoid anything that could be seen as old-fashioned.
+
+#### Table of Contents ####
+Brand, Upgrade, and Feature Names
+
+**WordPress**: WordPress is always written as “WordPress” and should not be translated or transliterated. WordPress.com also remains **WordPress.com** (do not translate). WordPress and WordPress.com have [different meanings](http://support.wordpress.com/com-vs-org/).
+
+WordPress.com theme names (e.g. Twenty Fourteen) are not to be translated.
+
+#### Translating Dates ####
+
+WordPress makes date display translatable using [PHP date formats](http://www.php.net/manual/function.date.php). You may come across date references when translating user interface strings. See below for examples of converted dates:
+
+Y/m/d g:i:s A is converted to 2014/01/15 6:20:40 PM
+j F, Y @ G:i:s is converted to 15 January, 2014 @ 18:20:40
+
+When translating for your locale, move the parameters  and add text as needed to confirm with the date format for your target language. Occasionally, replacing parameters (e.g. to 24-hour format with 12-hour format) will be appropriate for the locale.
+
+#### Character Encoding ####
+
+WordPress.com .po files use UTF-8 encoding. Using Unicode characters is acceptable, if the character is part of the target language (for example, “é” in “Sécurité”). For symbols (arrows, quotes, dashes), both are acceptable: either HTML symbol entities (such as &larr; or &rdquo;) or direct input of arrows, quotation marks etc from the locale-specific keyboard.
+
+Translated .po files need to be in Unicode/UTF-8 format without BOM (need to be checked before importing back into WordPress).
+
+#### HTML and Variables ####
+
+HTML code/entities and variables (placeholders such as %1$s, %s, %d, etc.) can be moved around within a string but should not be translated or modified. Rare exceptions are noted in locale-specific translation guides as applicable.
+
+
+
+
+
 From:
-https://make.wordpress.org/polyglots/handbook/translating/expectations/
+* https://make.wordpress.org/polyglots/handbook/translating/expectations/
+* https://en.support.wordpress.com/translation-style-guide/
+
+## Translation Resources ##
+https://en.support.wordpress.com/translation-resources/
