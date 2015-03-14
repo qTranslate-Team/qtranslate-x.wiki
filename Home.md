@@ -1,1 +1,1 @@
-For the information on plugin, please visit [WordPress website](https://wordpress.org/plugins/qtranslate-x/ "qTranslate-X description") and [qTranslate-X explained website](https://qtranslatexteam.wordpress.com/about/ "qTranslate-X explained website").
+The information abpout plugin published at [WordPress website](https://wordpress.org/plugins/qtranslate-x/ "qTranslate-X description") and [qTranslate-X explained website](https://qtranslatexteam.wordpress.com/about/ "qTranslate-X explained website").
