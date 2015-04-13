@@ -5,7 +5,7 @@ You can now start to contribute by either creating a **new** fork or using your 
 
 **Please choose your option below:**
 * [Create New Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#create-new-fork)
-* [Sync Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#sync-existing-fork)
+* [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#Use-existing-fork)
 
 ***
 
@@ -26,7 +26,7 @@ Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Trans
 
 ***
 
-# Sync Existing Fork #
+# Use Existing Fork #
 
 If you already have your own Fork from previous contributions, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
 
