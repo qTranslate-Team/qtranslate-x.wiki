@@ -4,7 +4,7 @@
 * [Frequently Asked Questions](https://github.com/qTranslate-Team/qtranslate-x/wiki/Frequently-Asked-Questions)
 * [Credentials](https://github.com/qTranslate-Team/qtranslate-x/wiki/Credentials)
 
-#### [Guide to Plugin Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Translation) ####
+#### [Guide to Plugin Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Plugin-Translation) ####
 
 1. [Fork qTranslate-X](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X)
  * [Create New Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#create-new-fork)
