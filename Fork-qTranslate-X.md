@@ -20,7 +20,7 @@ Clone your fork to your computer by pressing **Clone in Desktop** button.
 ![Clone button] (https://help.github.com/assets/images/help/repository/clone_in_mac.jpg)
 
 ### Start translating ###
-Your fork is set, the files should now be accessible in your computer and you are now ready to start translating qTranslate-X.
+Your fork is set, the files should be accessible in your computer and you are now ready to start translating qTranslate-X.
 
 Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate)
 
@@ -33,7 +33,7 @@ If you already have your own Fork from previous contributions, before you start 
 > IN PROGRESS "Syncing Process"
 
 ### Start translating ###
-Your fork is synced, the files should now be accessible in your computer and you are now ready to update your translation of qTranslate-X.
+Your fork is synced, the files should be accessible in your computer and you are now ready to update your translation of qTranslate-X.
 
 Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate)
 
