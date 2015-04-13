@@ -1,6 +1,11 @@
 >IN PROGRESS
 
-# Create New translation #
+* [Create New Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#create-new-translation)
+* [Update Existing Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#update-existing-translation)
+
+***
+
+# Create New Translation #
 >IN PROGRESS
 
 ### Submit your translating ###
