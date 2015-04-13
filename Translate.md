@@ -1,9 +1,10 @@
 >IN PROGRESS
 
-# Start New Translation #
+# Create New translation #
+>IN PROGRESS
 
 # Update Existing Translation #
-
+>IN PROGRESS
 
 ## About Locales ##
 
