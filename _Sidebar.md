@@ -8,7 +8,7 @@
 
 1. [Fork qTranslate-X](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X)
  * [Create New Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#create-new-fork)
- * [Sync Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#sync-existing-fork)
+ * [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#use-existing-fork)
 2. [Translate](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate)
  * [Create New Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#create-new-translation)
  * [Update Existing Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#update-existing-translation)
