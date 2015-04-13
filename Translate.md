@@ -3,8 +3,22 @@
 # Create New translation #
 >IN PROGRESS
 
+### Submit your translating ###
+Your translation is done, you are now ready to submit the files to qTranslate-Team.
+
+Next: [Submit Translation →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Submit-Translation)
+
+
+***
 # Update Existing Translation #
 >IN PROGRESS
+
+### Submit your translating ###
+Your translation is done, you are now ready to submit the files to qTranslate-Team.
+
+Next: [Submit Translation →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Submit-Translation)
+
+***
 
 ## About Locales ##
 
