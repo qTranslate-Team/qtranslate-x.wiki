@@ -34,7 +34,7 @@ When you fork qTranslate-X in order to add/update translations or to propose cha
 You can do this now or later as explained in [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#use-existing-fork)
 
 
-#### Start translating ####
+## Start translating ##
 Your fork is set, the files should be accessible in your computer and you are now ready to start translating qTranslate-X.
 
 Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate)
@@ -75,7 +75,7 @@ Push your rebased branched to your own forked repository on GitHub, called the *
 >`git push -f origin master`
 
 
-#### Start translating ####
+## Start translating ##
 Your fork is synced, the files should be accessible in your computer and you are now ready to update your translation of qTranslate-X.
 
 Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate)
