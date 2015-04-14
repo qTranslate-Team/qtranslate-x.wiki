@@ -31,7 +31,7 @@ Clone your fork to your computer by pressing **Clone in Desktop** button.
 
 When you fork qTranslate-X in order to add/update translations or to propose changes to the original repository, you should configure Git to pull changes from the original, or *upstream*, repository into the local clone of your fork.
 
-You can do this now or you can do this later as explained in [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#use-existing-fork)
+You can do this now or later as explained in [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#use-existing-fork)
 
 
 #### Start translating ####
@@ -43,20 +43,23 @@ Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Trans
 
 # Use Existing Fork #
 
-If you already have your own Fork, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
+If you already have your own Fork for a while, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
+
 
 ### 1. Configure Git to sync your fork with the original qTranslate-X ###
-This first configuration can be done as soon as you create the fork and it's necessary to keep your forked repository updated and synced with the original.
 
 Below are the **5** steps to keep your fork updated.  
-The step **1** is only needed once, and you can do it as soon as you clone your fork to your computer. In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**.
+
+In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**. This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
+
+> 1. Add the remote, call it *upstream*, you only need to do this is once:  
+> `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
 Then you can fetch all the branches from that *upstream* repository, and rebase your work to continue working on the upstream version. In terms of commands that might look like:
 
 Whenever you want to continue your translation, you should follow steps from **2** to **5** in order to sync your clone with original qTranslate-X repository.
 
-> 1. Add the remote, call it *upstream*, you only need to do this is once:  
-> `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
+
 
 > 2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
 > `git fetch upstream`
