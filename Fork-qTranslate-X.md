@@ -43,23 +43,20 @@ Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Trans
 
 # Use Existing Fork #
 
-If you already have your own Fork for a while, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
+If you already have your own Fork for a while, before you start to translate you need to make sure that your fork is up to date with the latest version of qTranslate-X.
 
 
-### 1. Configure Git to sync your fork with the original qTranslate-X ###
+### 1. Configure Git to sync your fork with original qTranslate-X ###
 
 Below are the **5** steps to keep your fork updated.  
 
-In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**. This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
+The step **1** is adding the original GitHub repository as a **remote** of your local clone of qTranslate-X.  This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
 
 > 1. Add the remote, call it *upstream*, you only need to do this is once:  
 > `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
-Then you can fetch all the branches from that *upstream* repository, and rebase your work to continue working on the upstream version. In terms of commands that might look like:
-
-Whenever you want to continue your translation, you should follow steps from **2** to **5** in order to sync your clone with original qTranslate-X repository.
-
-
+The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to you to receive all the latest updates and language files from original qTranslate-X repository.  
+You need to *fetch* all the branches from that *upstream* repository, and *rebase* your work to continue working on the *upstream* version. You can easily do this if you have a desktop GitHub Client installed or you can do it in the command line as follows:
 
 > 2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
 > `git fetch upstream`
@@ -72,7 +69,6 @@ Whenever you want to continue your translation, you should follow steps from **2
 
 > 5. Push your rebased branched to your own forked repository on GitHub:  
 > `git push -f origin master`
-
 
 
 #### Start translating ####
