@@ -9,9 +9,13 @@ Push the local files of your "master" *branch* to your forked repository on GitH
 
 ### 2. Create a *Pull Request* ###
 Open your browser and navigate to your qTranslate-X fork "master" branch.
-To submit your files you must do a *Pull Request* by pressing the **Compare, review, create Pull Request** button.
+Now you can see your latest commit in your GitHub forked repository.
+To submit your files you must do a *Pull Request* by pressing the **Compare, review, create pull request** button.
 
 <div align="left" ><img src=https://help.github.com/assets/images/help/pull_requests/pull-request-start-review-button.png height=170 /></div>
+
+You must add a brief comment and description on your update and then press the **Create pull request** button.
+<div align="left" ><img src=https://help.github.com/assets/images/help/pull_requests/pull-request-click-to-create.png height=142 /></div>
 
 
 ### GitHub References ###
