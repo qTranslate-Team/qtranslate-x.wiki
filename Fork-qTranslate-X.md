@@ -44,7 +44,7 @@ Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Trans
 # Use Existing Fork #
 
 If you already have your own qTranslate-X fork for a while, before you start to translate you need to make sure that your fork is up to date with the latest version of qTranslate-X.  
-Below are the **5** steps to keep your fork updated.  
+Below are the five steps to keep your fork updated.  
 
 ## Configure Git to sync your fork with original qTranslate-X ##
 
