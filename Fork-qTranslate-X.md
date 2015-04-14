@@ -50,23 +50,23 @@ Below are the **5** steps to keep your fork updated.
 
 The step **1** is adding the original GitHub repository as a **remote** of your local clone of qTranslate-X.  This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
 
-> 1. Add the remote, call it *upstream*:  
-> `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
+>1. Add the remote, call it *upstream*:  
+>`git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
 The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to you to receive all the latest updates and language files from original qTranslate-X repository.  
 You need to *fetch* all the branches from that *upstream* repository, and *rebase* your work to continue working on the *upstream* version. You can easily do this if you have a desktop GitHub Client installed or you can do it in the command line as follows:
 
-> 2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
-> `git fetch upstream`
+>2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
+>`git fetch upstream`
 
-> 3. Make sure that you're on your *master* branch:  
-> `git checkout master`
+>3. Make sure that you're on your *master* branch:  
+>`git checkout master`
 
-> 4. Rewrite your master branch so that any commits of yours that aren't already in upstream/master are replayed on top of that other branch:  
-> `git rebase upstream/master`
+>4. Rewrite your master branch so that any commits of yours that aren't already in upstream/master are replayed on top of that other branch:  
+>`git rebase upstream/master`
 
-> 5. Push your rebased branched to your own forked repository on GitHub:  
-> `git push -f origin master`
+>5. Push your rebased branched to your own forked repository on GitHub:  
+>`git push -f origin master`
 
 
 #### Start translating ####
