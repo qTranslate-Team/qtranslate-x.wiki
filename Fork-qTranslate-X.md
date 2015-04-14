@@ -46,21 +46,24 @@ If you already have your own Fork, before you start to translate you need to gar
 ### 1. Configure Git to sync your fork with the original qTranslate-X ###
 This first configuration can be done as soon as you create the fork and it's necessary to keep your forked repository updated and synced with the original.
 
-In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**. ("Remotes" are like nicknames for the URLs of repositories - origin is one, for example.) Then you can fetch all the branches from that upstream repository, and rebase your work to continue working on the upstream version. In terms of commands that might look like:
+In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**. Then you can fetch all the branches from that *upstream* repository, and rebase your work to continue working on the upstream version. In terms of commands that might look like:
 
-> 1. Add the remote, call it "upstream":  
+> 1. Add the remote, call it *upstream*:  
 > `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
 > 2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
 > `git fetch upstream`
 
-> 3. Make sure that you're on your master branch:  
+> 3. Make sure that you're on your *master* branch:  
 > `git checkout master`
 
 > 4. Rewrite your master branch so that any commits of yours that aren't already in upstream/master are replayed on top of that other branch:  
 > `git rebase upstream/master`
 
+> 5. Push your rebased branched to your own forked repository on GitHub:  
+> `git push -f origin master`
 
+The step [1](#) is only necessary once. Whenever you want to continue your translation, you should follow steps from 2 to 5 in order to sync your clone with original qTranslate-X repository.
 
 #### Start translating ####
 Your fork is synced, the files should be accessible in your computer and you are now ready to update your translation of qTranslate-X.
