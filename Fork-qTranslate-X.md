@@ -48,6 +48,8 @@ Below are the **5** steps to keep your fork updated.
 
 ## Configure Git to sync your fork with original qTranslate-X ##
 
+You can easily do this if you have a desktop GitHub Client installed on your computer or you can do it in the command line as follows.
+
 The first step can be done as soon as you create the fork, it is necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
 It adds the original GitHub repository as a **remote** of your local clone of qTranslate-X. 
 
@@ -55,10 +57,7 @@ It adds the original GitHub repository as a **remote** of your local clone of qT
 Add the original GitHub repository as a **remote** of your local clone of qTranslate-X. This is done only once. Add the remote called "upstream":
 > `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
-
-The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to you to receive all the latest updates and language files from original qTranslate-X repository.
-
-You need to *fetch* all the branches from that *upstream* repository, and *rebase* your work to continue working on the *upstream* version. You can easily do this if you have a desktop GitHub Client installed or you can do it in the command line as follows:
+The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to receive all the latest commits/updates and language files from original qTranslate-X repository.
 
 ### 2. Fetch all *remote* branches ###
 You need to *fetch* all the branches from the "upstream" *remote* into remote-tracking branches, such as upstream/master:
@@ -69,7 +68,7 @@ To make sure that you are on your "master" branch:
 >`git checkout master`
 
 ### 4. Rebase upstream/master ###
-Rewrite your master branch so that any commits of yours that aren't already in "upstream" *remote* / "master" branch are replayed on top of that branch latest updates:
+Rewrite your work in master branch so that any commits of yours that aren't already in "upstream" *remote* / "master" branch are replayed on top of that branch latest updates, to continue working on top of the *upstream* version:
 >`git rebase upstream/master`
 
 ### 5. Push rebased branched "origin" ###
