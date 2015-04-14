@@ -16,6 +16,10 @@ Fork your own copy of qTranslate-X to your account by pressing the **Fork** butt
 
 <div align="right" ><img src=https://help.github.com/assets/images/help/repository/fork_button.jpg height=74 /></div>
 
+Your fork now exists in:  
+`https://github.com/YOUR-USERNAME/qtranslate-x`
+
+
 ### Clone in Desktop ###
 Clone your fork to your computer by pressing **Clone in Desktop** button.  
 <div align="right"><img src=https://help.github.com/assets/images/help/repository/clone_in_mac.jpg height=196 /></div>
