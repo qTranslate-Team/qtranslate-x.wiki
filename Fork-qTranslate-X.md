@@ -27,7 +27,7 @@ Clone your fork to your computer by pressing **Clone in Desktop** button.
 <div align="right"><img src=https://help.github.com/assets/images/help/repository/clone_in_mac.jpg height=196 /></div>
 
 
-### 3. Configure Git to sync your fork with the original qTranslate-X ###
+### 3. Configure Git to sync your fork with original qTranslate-X ###
 
 When you fork qTranslate-X in order to add/update translations or to propose changes to the original repository, you should configure Git to pull changes from the original, or *upstream*, repository into the local clone of your fork.
 
@@ -43,16 +43,14 @@ Next: [Translate →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Trans
 
 # Use Existing Fork #
 
-If you already have your own Fork for a while, before you start to translate you need to make sure that your fork is up to date with the latest version of qTranslate-X.
-
-
-### 1. Configure Git to sync your fork with original qTranslate-X ###
-
+If you already have your own Fork for a while, before you start to translate you need to make sure that your fork is up to date with the latest version of qTranslate-X.  
 Below are the **5** steps to keep your fork updated.  
+
+### Configure Git to sync your fork with original qTranslate-X ###
 
 The step **1** is adding the original GitHub repository as a **remote** of your local clone of qTranslate-X.  This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
 
-> 1. Add the remote, call it *upstream*, you only need to do this is once:  
+> 1. Add the remote, call it *upstream*, you only need to do this is once:
 > `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
 The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to you to receive all the latest updates and language files from original qTranslate-X repository.  
