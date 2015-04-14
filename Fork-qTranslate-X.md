@@ -12,13 +12,14 @@ You can now start to contribute by either **creating a new** fork or by using yo
 # Create New Fork #
 
 ### Fork the repository ###
-Fork your own copy of qTranslate-X to your account by pressing the **Fork** button in the top of [qTranslate-X GitHub page](https://github.com/qTranslate-Team/qtranslate-x).
-<img align="right" src=https://help.github.com/assets/images/help/repository/fork_button.jpg height=74 />
+Fork your own copy of qTranslate-X to your account by pressing the **Fork** button in the top of [qTranslate-X GitHub page](https://github.com/qTranslate-Team/qtranslate-x).  
 
+<div align="right" ><img src=https://help.github.com/assets/images/help/repository/fork_button.jpg height=74 /></div>
 
 ### Clone in Desktop ###
-Clone your fork to your computer by pressing **Clone in Desktop** button.
-<div><img align="right" src=https://help.github.com/assets/images/help/repository/clone_in_mac.jpg height=196 /></div>
+Clone your fork to your computer by pressing **Clone in Desktop** button.  
+
+<div align="right" ><img src=https://help.github.com/assets/images/help/repository/clone_in_mac.jpg height=196 /></div>
 
 
 
