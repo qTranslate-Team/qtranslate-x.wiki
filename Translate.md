@@ -9,7 +9,7 @@ You can now contribute to qTranslate-X plugin by **creating a new translation fi
 # Create New Translation #
 >IN PROGRESS
 
-### Submit your translating ###
+### Submit your translation ###
 Your translation is done, you are now ready to submit the files to qTranslate-Team.
 
 Next: [Submit Translation →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Submit-Translation)
@@ -19,7 +19,7 @@ Next: [Submit Translation →](https://github.com/qTranslate-Team/qtranslate-x/w
 # Update Existing Translation #
 >IN PROGRESS
 
-### Submit your translating ###
+### Submit your translation ###
 Your translation is done, you are now ready to submit the files to qTranslate-Team.
 
 Next: [Submit Translation →](https://github.com/qTranslate-Team/qtranslate-x/wiki/Submit-Translation)
