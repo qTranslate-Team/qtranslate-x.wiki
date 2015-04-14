@@ -1,5 +1,6 @@
->IN PROGRESS
+You can now contribute to qTranslate-X plugin by **creating a new translation file** in your own language or by **updating the existing files** in case they are not up to date.
 
+**Please choose your option below:**
 * [Create New Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#create-new-translation)
 * [Update Existing Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Translate#update-existing-translation)
 
