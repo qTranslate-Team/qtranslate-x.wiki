@@ -48,7 +48,7 @@ This first configuration can be done as soon as you create the fork and it's nec
 
 In your local clone of qTranslate-X, you can add the original GitHub repository as a **remote**. Then you can fetch all the branches from that *upstream* repository, and rebase your work to continue working on the upstream version. In terms of commands that might look like:
 
-> 1. Add the remote, call it *upstream*:  
+> 1. Add the remote, call it *upstream*, you only need to do this is once:  
 > `git remote add upstream https://github.com/qTranslate-Team/qtranslate-x.git`
 
 > 2. Fetch all the branches of that remote into remote-tracking branches, such as upstream/master:  
@@ -63,7 +63,7 @@ In your local clone of qTranslate-X, you can add the original GitHub repository 
 > 5. Push your rebased branched to your own forked repository on GitHub:  
 > `git push -f origin master`
 
-The step [1](#) is only necessary once. Whenever you want to continue your translation, you should follow steps from 2 to 5 in order to sync your clone with original qTranslate-X repository.
+The step **1** is only necessary once. Whenever you want to continue your translation, you should follow steps from **2** to **5** in order to sync your clone with original qTranslate-X repository.
 
 #### Start translating ####
 Your fork is synced, the files should be accessible in your computer and you are now ready to update your translation of qTranslate-X.
