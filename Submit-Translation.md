@@ -14,8 +14,13 @@ To submit your files you must do a *Pull Request* by pressing the **Compare, rev
 
 <div align="left" ><img src=https://help.github.com/assets/images/help/pull_requests/pull-request-start-review-button.png height=170 /></div>
 
-You must add a brief comment and description on your update and then press the **Create pull request** button.
+
+You should now add a brief comment and description on your update and then press the **Create pull request** button.
 <div align="left" ><img src=https://help.github.com/assets/images/help/pull_requests/pull-request-click-to-create.png height=142 /></div>
+
+And you're done!
+
+Thank you for contributing to qTranslate-X! Whether it is a translation, a bug correction or a enhancement!
 
 
 ### GitHub References ###
