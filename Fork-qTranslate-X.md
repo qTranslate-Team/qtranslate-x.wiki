@@ -5,7 +5,7 @@ You can now start to contribute by either **creating a new** fork or by using yo
 
 **Please choose your option below:**
 * [Create New Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#create-new-fork)
-* [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#Use-existing-fork)
+* [Use Existing Fork](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#use-existing-fork)
 
 ***
 
