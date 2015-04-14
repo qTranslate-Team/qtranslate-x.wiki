@@ -48,7 +48,7 @@ Below are the **5** steps to keep your fork updated.
 
 ### Configure Git to sync your fork with original qTranslate-X ###
 
-The step **1** is adding the original GitHub repository as a **remote** of your local clone of qTranslate-X.  This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
+The **[step 1](https://github.com/qTranslate-Team/qtranslate-x/wiki/Fork-qTranslate-X#1-add-the-remote-call-it-upstream)** is adding the original GitHub repository as a **remote** of your local clone of qTranslate-X.  This first step can be done as soon as you create the fork as it's necessary to keep your forked repository updated and synced with the original in the future. This is done only once.
 
 The steps from **2** to **5** must be done every time you want to contribute with some translation, in order to you to receive all the latest updates and language files from original qTranslate-X repository.  
 You need to *fetch* all the branches from that *upstream* repository, and *rebase* your work to continue working on the *upstream* version. You can easily do this if you have a desktop GitHub Client installed or you can do it in the command line as follows:
