@@ -62,7 +62,9 @@ If you wish a menu item not to show up for a specific language, remove its trans
 Use plugin [Qtranslate Slug](https://wordpress.org/plugins/qtranslate-slug/).
 
 ### Can I build Google XML Sitemap, including pages with all different languages? ###
-Use plugin [Google XML Sitemaps v3 for qTranslate](https://wordpress.org/plugins/google-xml-sitemaps-v3-for-qtranslate/)
+Use plugin [Google XML Sitemaps v3 for qTranslate](https://wordpress.org/plugins/google-xml-sitemaps-v3-for-qtranslate/).
+
+In order to make it work with qTranslate-x plugin you **have to** enable **Compatibility Functions** (check module settings, it's under **Integration** tab).
 
 ### How do I customize images for flags? ###
 If you wish to use different flag images, point option "Flag Image Path" to your own folder, containing custom images outside of "plugins" or "themes" folders, where it will not be overridden during an update. Most people would put it somewhere under "uploads" folder.
