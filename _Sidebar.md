@@ -3,6 +3,7 @@
 * [Installation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Installation)
 * [Frequently Asked Questions](https://github.com/qTranslate-Team/qtranslate-x/wiki/Frequently-Asked-Questions)
 * [Credentials](https://github.com/qTranslate-Team/qtranslate-x/wiki/Credentials)
+* [Custom plugin integration](https://github.com/qTranslate-Team/qtranslate-x/wiki/Custom-page-(plugin)-integration)
 
 #### [Guide to Plugin Translation](https://github.com/qTranslate-Team/qtranslate-x/wiki/Guide-to-Plugin-Translation) ####
 
