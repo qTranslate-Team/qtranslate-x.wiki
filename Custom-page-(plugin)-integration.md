@@ -17,7 +17,7 @@ function any_name($admin_config) {
 }
 ```
 
-There are also other possible keys in `$admin_config` array but I have no idea how to use them.
+There are also other possible keys in `$admin_config` array:
 ```
   $admin_config[] = array(
     'preg_delimiter' => '#', // i have no idea
