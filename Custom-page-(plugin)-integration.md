@@ -16,3 +16,20 @@ function any_name($admin_config) {
   return $admin_config;
 }
 ```
+
+There are also other possible keys in `$admin_config` array but I have no idea how to use them.
+```
+  $admin_config[] = array(
+    'preg_delimiter' => '#', // i have no idea
+    'pages' => array(
+      'page-name.php' => '^(?!.*page=[^=&]+).*$' // this is probably regex which should return true for your page to include this `admin_config` forms
+    ),
+    'forms' => array(
+      'my_form' => array(
+        'fields' => array(
+          'my_field' => array()
+        ),
+      ),
+    ),
+  );
+```
