@@ -22,7 +22,8 @@ There are also other possible keys in `$admin_config` array but I have no idea h
   $admin_config[] = array(
     'preg_delimiter' => '#', // i have no idea
     'pages' => array(
-      'page-name.php' => '^(?!.*page=[^=&]+).*$' // this is probably regex which should return true for your page to include this `admin_config` forms
+       // this is regex and page name has to match your custom page
+      'page-name.php' => '^(?!.*page=[^=&]+).*$'
     ),
     'forms' => array(
       'my_form' => array(
