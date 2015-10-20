@@ -1,1 +1,1 @@
-General description is available at [WordPress website](https://wordpress.org/plugins/qtranslate-x/ "qTranslate-X description").
+General description is available at [WordPress website](https://wordpress.org/plugins/qtranslate-x/ "qTranslate-X description") and at [qTranslate-X explained](https://qtranslatexteam.wordpress.com/about/) website.
