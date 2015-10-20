@@ -1,1 +1,1 @@
-Visit [qTranslate-X explained website](https://qtranslatexteam.wordpress.com/credentials/) for the credential information.
+Visit [qTranslate-X explained](https://qtranslatexteam.wordpress.com/credentials/) website for the credential information.
