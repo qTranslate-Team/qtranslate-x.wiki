@@ -1,3 +1,7 @@
+Integration Guide is published and maintained at [qTranslate-X explained](https://qtranslatexteam.wordpress.com/integration/) website.
+
+User contributed notes:
+
 Use `i18n_admin_config` hook and return array with your custom form data.
 
 Example (form id `my_form` field id `my_field`):
