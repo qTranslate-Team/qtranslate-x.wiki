@@ -1,1 +1,1 @@
-The list of FAQ are published and maintained at [qTranslate-X explained website](https://qtranslatexteam.wordpress.com/faq).
+The list of FAQ are published and maintained at [qTranslate-X explained](https://qtranslatexteam.wordpress.com/faq) website.
