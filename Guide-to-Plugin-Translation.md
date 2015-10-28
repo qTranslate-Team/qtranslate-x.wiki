@@ -1,6 +1,6 @@
 You can help qTranslate-Team to translate [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) multilanguage plugin for WordPress in your own language.
 
-Most people use free program [Poedit](http://poedit.net/) to do the translation.
+Most people use free program [Poedit](http://poedit.net/) to do the translation. Plugin [Loco Translate](https://wordpress.org/plugins/loco-translate/) is very helpful as well.
 
 All `.po` files to be translated can be downloaded from the [folder 'lang' of GitHub repository](https://github.com/qTranslate-Team/qtranslate-x/tree/master/lang). You may edit them anyway you are accustomed to and send us the result back through either GitHub or via e-mail. Using GitHub framework is preferable, because it allows to easily track and merge the changes, however, it requires some learning, unless you are already familiar with GitHub. In any case, the most important is to get the translation done, so use any way which is the most efficient and comfortable for you.
 
